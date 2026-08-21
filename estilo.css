@@ -11,7 +11,7 @@ body{/* Configurações gerais da página */
     padding-bottom: 90px; /* Espaço para não ficar escondido atrás do rodapé */
 }
 header{/* Cabeçalho fixo no topo */
-    background-color: #1e3a8a;  /* Cor de fundo */
+    background-color: #ebb2dc;  /* Cor de fundo */
     color: white; /* Cor das letras */
     text-align: center; /* Centraliza o conteúdo */
     padding: 20px;  /* Espaçamento interno */
@@ -43,7 +43,7 @@ main{      /* Área principal */
     margin-bottom: 50px;  /* Espaço inferior */
 }
 .pagina h2{  /* Título principal */
-    color: #1e3a8a;  /* Cor azul */
+    color: #d10073;  /* Cor azul */
     font-size: 32px;   /* Tamanho da fonte */
     margin-bottom: 20px;  /* Espaço inferior */
 }
@@ -72,9 +72,9 @@ main{      /* Área principal */
 .card:hover .card-interno{     /* Ao passar o mouse sobre o cartão */
     transform: rotateY(180deg);     /* Faz o cartão girar */
     box-shadow:
-    0 0 20px #3b82f6,
-    0 0 40px #60a5fa,
-    0 0 60px #93c5fd;    /* Cria uma sombra azul ao redor */
+    0 0 20px #f63ba2,
+    0 0 40px #f74de0,
+    0 0 60px #fd93f8;    /* Cria uma sombra azul ao redor */
     border-radius: 20px;   /* Bordas arredondadas */
 }
 .frente,
@@ -112,7 +112,7 @@ main{      /* Área principal */
     background-color: white;
 
     /* Letras azuis */
-    color: #1e3a8a;
+    color: #bd0b73;
 }
 
 
@@ -120,7 +120,7 @@ main{      /* Área principal */
 .verso{
 
     /* Fundo azul */
-    background-color: #2563eb;
+    background-color: #a80076;
 
     /* Letras brancas */
     color: white;
