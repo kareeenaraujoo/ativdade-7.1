@@ -5,7 +5,7 @@
 }
 body{/* Configurações gerais da página */
     font-family: Arial, Helvetica, sans-serif;/* Define a fonte principal */
-    background: linear-gradient(to right, #dbeafe, #eff6ff);     /* Cria um fundo com degradê azul claro */
+    background: linear-gradient(to right, #edbbf1, #eff6ff);     /* Cria um fundo com degradê azul claro */
     min-height: 100vh;    /* Define altura mínima da página */
     padding-top: 120px;   /* Espaço para não ficar escondido atrás do cabeçalho */
     padding-bottom: 90px; /* Espaço para não ficar escondido atrás do rodapé */
@@ -155,7 +155,7 @@ main{      /* Área principal */
 footer{
 
     /* Cor de fundo */
-    background-color: #1e3a8a;
+    background-color: #ff09b5;
 
     /* Cor do texto */
     color: white;
